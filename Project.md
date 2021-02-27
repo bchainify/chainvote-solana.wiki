@@ -36,3 +36,11 @@ ADD LINK TO VIDEO DEMOING THE FUNCTIONING OF THE PROJECT
 
 ADD SCREENSHOTS HERE 
 
+# Team Members
+
+* Abhir Elandasserry - abhir1234@gmail.com
+* Prasad Kumkar - prasadkumkar111@gmail.com
+* Kristine Mallari - kristinemallari@gmail.com 
+* Hakeem Oréwọlé - yorewole@gmail.com 
+* Tevo Saks - tevosaks@gmail.com 
+* Marlene Veum - marlene.veum@gmail.com 
