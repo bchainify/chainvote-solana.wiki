@@ -1,7 +1,7 @@
 ![Bchainfiy Chainvote on Solana](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify-Chainvote-Solana-banner.png)
 
-# #chainvote-solana-bchainify
-# A DeFi (Decentralized Finance) applications project for Corporate Governance using [Solana Blockchain](https://solana.com/) and submitted in the [Solana Foundation x Serum DeFi Hackathon 2021](https://github.com/solana-labs/defi-hackathon) ] 
+### #chainvote-solana-bchainify
+#### A DeFi (Decentralized Finance) applications project for Corporate Governance using [Solana Blockchain](https://solana.com/) and submitted in the [Solana Foundation x Serum DeFi Hackathon 2021](https://github.com/solana-labs/defi-hackathon) ] 
 # Overview
 
                          
