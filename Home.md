@@ -21,8 +21,8 @@ See our [Github repo here](https://github.com/bchainify/chainvote-solana) for mo
 ***
 ## Who's it for
 
-<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/2.png" width="650" height="450">
-<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/6.png" width="650" height="450">
-<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/9.png" width="650" height="450">
-<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/10.png" width="650" height="450">
-<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/11.png" width="650" height="450">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/2.png" width="40%" height="40%">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/6.png" width="40%" height="40%">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/9.png" width="40%" height="40%">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/10.png" width="40%" height="40%">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/11.png" width="40%" height="40%">
