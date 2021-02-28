@@ -19,6 +19,10 @@ Our project is to build an environment of trust, transparency, and accountabilit
 See our [Github repo here](https://github.com/bchainify/chainvote-solana) for more details.
 
 ***
+
+## What it does
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/Solana%20diagram.png" width="40%" height="40%">
+
 ## Who's it for
 
 <img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/2.png" width="40%" height="40%">
