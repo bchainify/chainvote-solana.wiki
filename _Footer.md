@@ -18,7 +18,7 @@
 
 **Tevo Saks**  | [Daap design flow](https://github.com/bchainify/chainvote-solana/blob/main/mktg/bchainify-chainvote-cg-product-roadmap.png)
 
-**Marlene Veum**  | [Product Lead](https://foobar.bchainify.com/marlene/)
+**Marlene Veum**  | [Product Lead](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify_Chainvote_Solana_LeanCanvas_2021.pdf)
 
 
 
@@ -27,4 +27,4 @@
 
 **[Project - Bchainify Chainvote on Solana](https://github.com/bchainify/chainvote-solana/)**
 
-**[Lean Canvas 1-page business plan](https://foobar.bchainify.com/.pdf)**
+**[Lean Canvas 1-page business plan](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify_Chainvote_Solana_LeanCanvas_2021.pdf)**
