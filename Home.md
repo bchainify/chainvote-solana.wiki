@@ -21,7 +21,7 @@ See our [Github repo here](https://github.com/bchainify/chainvote-solana) for mo
 ***
 
 ## What it does
-<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/Solana%20diagram.png" width="70%" height="70%">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/Solana%20diagram.png" width="100%" height="100%">
 
 ## Who's it for
 
