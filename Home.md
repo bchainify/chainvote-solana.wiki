@@ -21,12 +21,9 @@ See our [Github repo here](https://github.com/bchainify/chainvote-solana) for mo
 ***
 ## What it Does
 
-* Item 
-* Item
-* Item
-* Item
-* Item
-* Item
-
-![Bchainify Chainvote Solutions](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Solutions.png)
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/2.png" width="450" height="450">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/6.png" width="250" height="450">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/9.png" width="450" height="450">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/10.png" width="450" height="450">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/11.png" width="450" height="450">
 
