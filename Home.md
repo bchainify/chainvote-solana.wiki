@@ -1,7 +1,7 @@
-[![Bchainfiy Chainvote on Solana](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify-Chainvote-Solana-banner.png)
+![Bchainfiy Chainvote on Solana](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify-Chainvote-Solana-banner.png)
 
-# chainvote-solana-bchainify 
-# [A DeFi (Decentralized Finance) applications project for Corporate Governance using [Solana Blockchain](https://solana.com/) and submitted in the [Solana Foundation x Serum DeFi Hackathon 2021](https://github.com/solana-labs/defi-hackathon) ] 
+# #chainvote-solana-bchainify
+# A DeFi (Decentralized Finance) applications project for Corporate Governance using [Solana Blockchain](https://solana.com/) and submitted in the [Solana Foundation x Serum DeFi Hackathon 2021](https://github.com/solana-labs/defi-hackathon) ] 
 # Overview
 
                          
@@ -19,11 +19,10 @@ Our project is to build an environment of trust, transparency, and accountabilit
 See our [Github repo here](https://github.com/bchainify/chainvote-solana) for more details.
 
 ***
-## What it Does
+## Who's it for
 
-<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/2.png" width="450" height="450">
-<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/6.png" width="250" height="450">
-<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/9.png" width="450" height="450">
-<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/10.png" width="450" height="450">
-<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/11.png" width="450" height="450">
-
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/2.png" width="650" height="450">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/6.png" width="650" height="450">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/9.png" width="650" height="450">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/10.png" width="650" height="450">
+<img src="https://github.com/bchainify/chainvote-solana/blob/main/mktg/11.png" width="650" height="450">
