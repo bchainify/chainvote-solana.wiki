@@ -1,8 +1,8 @@
-## https://github.com/bchainify/wyvote2020 Apps that we built
+## https://github.com/bchainify/chainvote-solana Apps that we built
 
-[Election Official Admin Portal](https://admin.bchainify.dev)
+[Corporate Secretary Admin Portal](https://admin.bchainify.dev)
 
-[Authorized Voter Portal](https://voter.bchainify.com)
+[Shareholder Member Portal](https://chainvote.solana.bchainify.com)
 
 ***
 
