@@ -6,19 +6,19 @@
 
 ***
 
-## Developer Demos
+## Our Team
 
-**Kristine Mallari** | [Bchainify Chainvote Design Lead & Content Creating](https://www.youtube.com/watch?v=ZTe1iIL50yI&feature=emb_logo)
+**Kristine Mallari** United States | [Bchainify Chainvote Design Lead & Content Creating](https://www.youtube.com/watch?v=ZTe1iIL50yI&feature=emb_logo)
 
-**Abhir Elandasserry** | [Solana Backend](https://foobar.bchainify.com/abhir/)
+**Abhir Elandasserry** United States | [Solana Backend](https://github.com/bchainify/chainvote-solana)
 
-**Prasad Kumkar**  | [Chainvote Solana Frontend Portal](https://foobar.bchainify.com/prasad/)
+**Prasad Kumkar** India | [Chainvote Solana Frontend Portal](https://github.com/bchainify/chainvote-solana)
 
-**Hakeem Oréwọlé** | [Solan Smart Contract and Backend](https://foobar.bchainify.com/hakeem/)
+**Hakeem Oréwọlé** Nigeria | [Solan Smart Contract and Backend](https://github.com/bchainify/chainvote-solana-contract)
 
-**Tevo Saks**  | [Daap design flow](https://github.com/bchainify/chainvote-solana/blob/main/mktg/bchainify-chainvote-cg-product-roadmap.png)
+**Tevo Saks** Estonia | [Daap design flow](https://github.com/bchainify/chainvote-solana/blob/main/mktg/bchainify-chainvote-cg-product-roadmap.png)
 
-**Marlene Veum**  | [Product Lead](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify_Chainvote_Solana_LeanCanvas_2021.pdf)
+**Marlene Veum** United States  | [Product Lead](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify_Chainvote_Solana_LeanCanvas_2021.pdf)
 
 
 
