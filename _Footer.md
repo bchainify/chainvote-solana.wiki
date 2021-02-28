@@ -16,7 +16,7 @@
 
 **Hakeem Oréwọlé** | [Solan Smart Contract and Backend](https://foobar.bchainify.com/hakeem/)
 
-**Tevo Saks**  | [Daap design flow](https://foobar.bchainify.com/tevo/)
+**Tevo Saks**  | [Daap design flow](https://github.com/bchainify/chainvote-solana/blob/main/mktg/bchainify-chainvote-cg-product-roadmap.png)
 
 **Marlene Veum**  | [Product Lead](https://foobar.bchainify.com/marlene/)
 
