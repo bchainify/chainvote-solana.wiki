@@ -8,7 +8,7 @@
 
 ## Developer Demos
 
-**Kristine Mallari** | [Bchainify Chainvote Design Lead & Content Creating](https://foobar.bchainify.com/kristine/)
+**Kristine Mallari** | [Bchainify Chainvote Design Lead & Content Creating](https://www.youtube.com/watch?v=ZTe1iIL50yI&feature=emb_logo)
 
 **Abhir Elandasserry** | [Solana Backend](https://foobar.bchainify.com/abhir/)
 
