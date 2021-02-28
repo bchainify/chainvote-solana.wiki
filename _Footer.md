@@ -10,11 +10,11 @@
 
 **Kristine Mallari** | [Bchainify Chainvote Design Lead & Content Creating](https://foobar.bchainify.com/kristine/)
 
-**Abhir Elandasserry | [Solana Backend](hhttps://foobar.bchainify.com/abhir/)
+**Abhir Elandasserry** | [Solana Backend](hhttps://foobar.bchainify.com/abhir/)
 
-****Prasad Kumkar****  | [Chainvote Frontend Portal](https://foobar.bchainify.com/prasad/)
+**Prasad Kumkar**  | [Chainvote Frontend Portal](https://foobar.bchainify.com/prasad/)
 
-**Hakeem Oréwọlé | [Solan Smart Contract and Backend](https://foobar.bchainify.com/hakeem/)
+**Hakeem Oréwọlé** | [Solan Smart Contract and Backend](https://foobar.bchainify.com/hakeem/)
 
 **Tevo Saks**  | [Daap design flow](https://foobar.bchainify.com/tevo/)
 
