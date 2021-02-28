@@ -25,6 +25,6 @@
 ***
 ## Resources
 
-**[Project - Bchainify Chainvote on Solana](https://github.com/bchainify/chainvote-solana/)**
+**[Project Source - Bchainify Chainvote on Solana](https://github.com/bchainify/chainvote-solana/)**
 
 **[Lean Canvas 1-page business plan](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify_Chainvote_Solana_LeanCanvas_2021.pdf)**
