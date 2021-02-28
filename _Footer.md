@@ -1,8 +1,7 @@
-## https://github.com/bchainify/chainvote-solana Apps that we built
+## What we are building
+https://github.com/bchainify/chainvote-solana 
 
-[Corporate Secretary Admin Portal](https://admin.bchainify.dev)
-
-[Shareholder Member Portal](https://chainvote.solana.bchainify.com)
+https://github.com/bchainify/chainvote-solana-contract
 
 ***
 
