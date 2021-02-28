@@ -9,7 +9,7 @@ Abhir Elandasserry | Prasad Kumkar | Kristine Mallari | Hakeem Oréwọlé | Tev
 
 **March 1, 2021**
 
->  “DAOs are the new form of Corporate Governance.  Our project is built on Solana’s fast, secure, and censorship-resistant blockchain platform, allowing us to provide an interactive, immutable, and innovative solution for Corporate Governance and trust.”
+>  “DAOs are the new form of Corporate Governance.  Our project is built on Solana’s fast, secure, and censorship-resistant blockchain platform allowing us to provide an interactive, immutable, and innovative solution for Corporate Governance and trust.”
 >              — Marlene Veum, Bchainify Founder
 
 ## Abstract
