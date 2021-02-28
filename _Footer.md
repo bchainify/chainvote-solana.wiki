@@ -1,0 +1,30 @@
+## https://github.com/bchainify/wyvote2020 Apps that we built
+
+[Election Official Admin Portal](https://admin.bchainify.dev)
+
+[Authorized Voter Portal](https://voter.bchainify.com)
+
+***
+
+## Developer Demos
+
+**Kristine Mallari** | [Bchainify Chainvote Design Lead & Content Creating](https://foobar.bchainify.com/kristine/)
+
+**Abhir Elandasserry | [Solana Backend](hhttps://foobar.bchainify.com/abhir/)
+
+****Prasad Kumkar****  | [Chainvote Frontend Portal](https://foobar.bchainify.com/prasad/)
+
+**Hakeem Oréwọlé | [Solan Smart Contract and Backend](https://foobar.bchainify.com/hakeem/)
+
+**Tevo Saks**  | [Daap design flow](https://foobar.bchainify.com/tevo/)
+
+**Marlene Veum**  | [Product Lead](https://foobar.bchainify.com/marlene/)
+
+
+
+***
+## Resources
+
+**[Project - Bchainify Chainvote on Solana](https://github.com/bchainify/chainvote-solana/)**
+
+**[Lean Canvas 1-page business plan](https://foobar.bchainify.com/.pdf)**
