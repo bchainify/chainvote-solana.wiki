@@ -1,7 +1,7 @@
-[![WyVote 2021 & Beyond](https://github.com/bchainify/wyvote2020/blob/main/src/assets/img/wyvote2020_site_banner.png)
+[![Bchainfiy Chainvote on Solana](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify-Chainvote-Solana-banner.png)
 
-# WYVote 2021 & Beyond! 
-# [A case study for a Blockchain eVoting system for Wyoming & broader adoption in the United States] 
+# chainvote-solana-bchainify 
+# [A DeFi (Decentralized Finance) applications project for Corporate Governance using [Solana Blockchain](https://solana.com/) and submitted in the [Solana Foundation x Serum DeFi Hackathon 2021](https://github.com/solana-labs/defi-hackathon) ] 
 # Overview
 
                          
@@ -9,7 +9,7 @@ Abhir Elandasserry | Prasad Kumkar | Kristine Mallari | Hakeem Oréwọlé | Tev
 
 **March 1, 2021**
 
->  “DAOs are the new form of Corporate Governance.....”
+>  “DAOs are the new form of Corporate Governance.  Our project is built on Solana’s fast, secure, and censorship-resistant blockchain platform, allowing us to provide an interactive, immutable, and innovative solution for Corporate Governance and trust.”
 >              — Marlene Veum, Bchainify Founder
 
 ## Abstract
