@@ -3,7 +3,7 @@
 [Bchainify Chainvote on Solana](https://www.youtube.com/watch?v=ZTe1iIL50yI&feature=emb_logo)
 
 # Project Demo 
-[Bchainify Dapp Demo](https://www.youtube.com/watch?v=3HgVMl-DlsQ)
+[Bchainify Chainvote Dapp Demo](https://www.youtube.com/watch?v=3HgVMl-DlsQ)
 
 # Github Repos
 [Frontend](https://github.com/bchainify/chainvote-sol-frontend) and 
