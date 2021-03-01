@@ -13,7 +13,7 @@ https://github.com/bchainify/chainvote-solana-contract
 
 **Prasad Kumkar** India | [Chainvote Solana Frontend Portal](https://github.com/bchainify/chainvote-solana)
 
-**Hakeem Oréwọlé** Nigeria | [Solan Smart Contract and Backend](https://github.com/bchainify/chainvote-solana-contract)
+**Hakeem Oréwọlé** Nigeria | [Solana Smart Contract and Backend](https://youtu.be/3HgVMl-DlsQ)
 
 **Tevo Saks** Estonia | [Daap design flow](https://github.com/bchainify/chainvote-solana/blob/main/mktg/bchainify-chainvote-cg-product-roadmap.png)
 
