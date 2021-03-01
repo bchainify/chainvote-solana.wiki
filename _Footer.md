@@ -3,9 +3,9 @@
 
 [SOL Smart Contract & Backend](https://github.com/bchainify/chainvote-solana-contract)
 
-[Dapp Starter Frontend development](https://github.com/bchainify/chainvote-solana) 
+[#DappStarter Frontend development](https://github.com/bchainify/chainvote-solana) 
 
-[Solana Rust contract](https://github.com/bchainify/chainvote-solana-contract)
+[Solana Rust contract development for DappStarter Dapp](https://github.com/bchainify/chainvote-solana-contract)
 
 ***
 
