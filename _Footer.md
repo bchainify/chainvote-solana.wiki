@@ -23,10 +23,12 @@
 
 **Marlene Veum** United States  | [Product Lead](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify_Chainvote_Solana_LeanCanvas_2021.pdf)
 
+***
+# Github Repos
+[Frontend](https://github.com/bchainify/chainvote-sol-frontend) and 
+[SOL Smart Contract & Backend](https://github.com/bchainify/chainvote-solana-contract)
 
 ***
 ## Resources
-
-**[Project Source - Bchainify Chainvote on Solana](https://github.com/bchainify/chainvote-solana/)**
 
 **[Lean Canvas 1-page business plan](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify_Chainvote_Solana_LeanCanvas_2021.pdf)**
