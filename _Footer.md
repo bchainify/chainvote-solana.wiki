@@ -3,9 +3,9 @@
 
 [SOL Smart Contract & Backend](https://github.com/bchainify/chainvote-solana-contract)
 
-[#DappStarter Frontend development](https://github.com/bchainify/chainvote-solana) 
+[Dev work with DappStarter Frontend](https://github.com/bchainify/chainvote-solana) 
 
-[Solana Rust contract development for DappStarter Dapp](https://github.com/bchainify/chainvote-solana-contract)
+[Dev work with Solana Rust contract development for DappStarter Dapp](https://github.com/bchainify/chainvote-solana-contract)
 
 ***
 
@@ -17,12 +17,11 @@
 
 **Prasad Kumkar** India | [Chainvote Solana Frontend Portal](https://github.com/bchainify/chainvote-solana)
 
-**Hakeem Oréwọlé** Nigeria | [Solana Smart Contract and Backend](https://youtu.be/3HgVMl-DlsQ)
+**Hakeem Oréwọlé** Nigeria | [Solana Dapp frontend & Smart Contract and Backend](https://www.youtube.com/watch?v=3HgVMl-DlsQ)
 
 **Tevo Saks** Estonia | [Daap design flow](https://github.com/bchainify/chainvote-solana/blob/main/mktg/bchainify-chainvote-cg-product-roadmap.png)
 
 **Marlene Veum** United States  | [Product Lead](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify_Chainvote_Solana_LeanCanvas_2021.pdf)
-
 
 
 ***
