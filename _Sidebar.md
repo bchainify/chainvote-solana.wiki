@@ -5,3 +5,7 @@
 # Project Proposition
 
 [Lean-Canvas Product One-Pager](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify_Chainvote_Solana_LeanCanvas_2021.pdf)
+
+#Github Repos
+[Frontend](https://github.com/bchainify/chainvote-sol-frontend) and 
+[SOL Smart Contract & Backend](https://github.com/bchainify/chainvote-solana-contract)
