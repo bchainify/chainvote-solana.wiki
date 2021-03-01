@@ -15,9 +15,9 @@
 
 **Abhir Elandasserry** United States | [Solana Backend](https://github.com/bchainify/chainvote-solana)
 
-**Prasad Kumkar** India | [Chainvote Solana Frontend Portal](https://github.com/bchainify/chainvote-solana)
+**Prasad Kumkar** India | [Dev work Chainvote Solana Frontend Portal](https://github.com/bchainify/chainvote-solana)
 
-**Hakeem Oréwọlé** Nigeria | [Solana Dapp frontend & Smart Contract and Backend](https://www.youtube.com/watch?v=3HgVMl-DlsQ)
+**Hakeem Oréwọlé** Nigeria | [Dev work Solana Dapp frontend & Smart Contract and Backend](https://www.youtube.com/watch?v=3HgVMl-DlsQ)
 
 **Tevo Saks** Estonia | [Daap design flow](https://github.com/bchainify/chainvote-solana/blob/main/mktg/bchainify-chainvote-cg-product-roadmap.png)
 
