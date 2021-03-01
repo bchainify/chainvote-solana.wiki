@@ -5,6 +5,8 @@
 # Project Demo 
 [Bchainify Chainvote Dapp Demo](https://www.youtube.com/watch?v=3HgVMl-DlsQ)
 
+Try it out here: http://144.202.72.207:3000/login
+
 # Github Repos
 [Frontend](https://github.com/bchainify/chainvote-sol-frontend) and 
 [SOL Smart Contract & Backend](https://github.com/bchainify/chainvote-solana-contract)
