@@ -1,7 +1,11 @@
 ## What we are building
-https://github.com/bchainify/chainvote-solana 
+[Frontend](https://github.com/bchainify/chainvote-sol-frontend)
 
-https://github.com/bchainify/chainvote-solana-contract
+[SOL Smart Contract & Backend](https://github.com/bchainify/chainvote-solana-contract)
+
+[Dapp Starter Frontend development](https://github.com/bchainify/chainvote-solana) 
+
+[Solana Rust contract](https://github.com/bchainify/chainvote-solana-contract)
 
 ***
 
