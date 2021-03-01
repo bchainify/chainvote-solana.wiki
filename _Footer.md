@@ -1,5 +1,5 @@
 ## What we are building
-[Frontend](https://github.com/bchainify/chainvote-sol-frontend)
+[Daap Frontend](https://github.com/bchainify/chainvote-sol-frontend)
 
 [SOL Smart Contract & Backend](https://github.com/bchainify/chainvote-solana-contract)
 
