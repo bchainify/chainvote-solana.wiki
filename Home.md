@@ -16,7 +16,7 @@ Abhir Elandasserry | Prasad Kumkar | Kristine Mallari | Hakeem Oréwọlé | Tev
 
 Our project is to build an environment of trust, transparency, and accountability on Solana’s fast, secure, and censorship-resistant blockchain platform. Using a Solana smart contract the Corporate Secretary is able to publish an agenda with proposals to bring before the board and voting members. When publishing the proposal the smart contract will send voting members the SOL voting token(s) to their wallet, automating notification for new items to review for voting. Using the Chainvote Daap Voting members can see the proposals and use SOL token to cast their vote, (1) SOL token = (1) vote.  We are looking for a [Solana Project Grant](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify_Chainvote_Solana_LeanCanvas_2021.pdf) to continue building **[#Solana-Foundation-x-Serum-DeFi-Hackathon-2021](https://github.com/solana-labs/defi-hackathon).**
 
-See our [Github repo here](https://github.com/bchainify/chainvote-solana) for more details.
+See our Project Github repos [Frontend](https://github.com/bchainify/chainvote-sol-frontend) and [SOL Smart Contract & Backend](https://github.com/bchainify/chainvote-solana-contract) for more details.
 
 ***
 
