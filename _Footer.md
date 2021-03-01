@@ -11,7 +11,7 @@
 
 ## Our Team
 
-**Kristine Mallari** United States | [Bchainify Chainvote Design Lead & Content Creating](https://www.youtube.com/watch?v=ZTe1iIL50yI&feature=emb_logo)
+**Kristine Mallari** United States | [Bchainify Chainvote Design Lead & Content Creating](https://www.youtube.com/watch?v=KT5GeZ5lXjU)
 
 **Abhir Elandasserry** United States | [Solana Backend](https://github.com/bchainify/chainvote-solana)
 
