@@ -14,5 +14,6 @@ Try the Live App Demo: https://bchainify-chainvote-solana.netlify.app/login
 # Project Proposition
 [Lean-Canvas Product One-Pager](https://github.com/bchainify/chainvote-solana/blob/main/mktg/Bchainify_Chainvote_Solana_LeanCanvas_2021.pdf)
 
-#Twitter
+# Twitter
+
 [@bchainify](https://twitter.com/bchainify)
